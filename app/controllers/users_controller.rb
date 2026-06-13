@@ -1,5 +1,24 @@
 class UsersController < ApplicationController
+  def index
+    @users = User.all
+  end
+
   def show
-    @users = "You've done it!"
+  end
+
+  def new
+    @user = User.new
+  end
+
+  def create
+  end
+
+  def edit
+  end
+
+  def update
+  end
+
+  def destroy
   end
 end
